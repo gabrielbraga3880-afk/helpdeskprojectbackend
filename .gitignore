@@ -1,0 +1,70 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+Arquivos de Build e Compilação
+/target/
+/bin/
+
+IDE e Arquivos de Configuração
+.idea
+.vscode
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings
+
+Logs
+*.log
+logs/
+
+Variáveis de Ambiente e Segredos (MUITO IMPORTANTE!)
+# Se você tiver um arquivo .env ou application-prod.properties com senhas de banco de dados, adicione-o aqui.
+# Exemplo, se você usa um arquivo de ambiente separado:
+# application-dev.properties
+# application-prod.properties
+Cache de Dependências
+.gradle
+/out/
+/build/
+
+Dependências Maven
+/lib/
+/repo/
+
+Outros
+*.jar
+*.war
+*.zip
+*.rar
+
+### VS Code ###
+.vscode/
